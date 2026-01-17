@@ -3,3 +3,36 @@
     padding: 0;
     box-sizing: border-box;
 }
+ 
+body {
+    max-width: 500px;
+}
+
+.vh {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.mess {
+    display: flex;
+    flex-grow: 1; /*Cut page*/
+    background-color: #1C1D22;
+    overflow: hidden;  /*Scroll*/
+}
+
+/*Bar icon*/
+
+.bar {
+    width: 60px;
+    background-color: #141318;
+
+    img {
+        width: 50px;
+        margin: 5px;
+    }
+    
+    img[src*="server"]{
+        border-radius: 50%;
+    }
+}
