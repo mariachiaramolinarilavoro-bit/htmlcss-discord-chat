@@ -3,9 +3,14 @@
     padding: 0;
     box-sizing: border-box;
 }
- 
+
 body {
-    max-width: 500px;
+    width: 512px;
+    font-family: "Nunito",sans-serif;
+}
+
+h1 {
+
 }
 
 .vh {
@@ -16,9 +21,11 @@ body {
 
 .mess {
     display: flex;
-    flex-grow: 1; /*Cut page*/
+    flex-grow: 1;
+    /*Cut page*/
     background-color: #1C1D22;
-    overflow: hidden;  /*Scroll*/
+    overflow: hidden;
+    /*Scroll*/
 }
 
 /*Bar icon*/
@@ -31,8 +38,45 @@ body {
         width: 50px;
         margin: 5px;
     }
-    
-    img[src*="server"]{
+
+    img[src*="server"] {
         border-radius: 50%;
     }
+}
+
+main {
+    width: 100vh;
+    color: white;
+}
+
+/*Button*/
+
+.add {
+    border: none;
+    background-color: #373A43;
+    color: white;
+    border-radius: 20px;
+    padding: 5px 80px;
+}
+
+.search {
+    border: none;
+    background-color: #373A43;
+    color: white;
+    line-height: 1;
+    /*Square*/
+    padding: 5px;
+    border-radius: 50%;
+}
+
+.button{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+footer {
+    height: 80px;
+    background-color: #2D2D35;
+    flex-shrink: 0;
 }
