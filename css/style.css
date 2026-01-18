@@ -6,7 +6,7 @@
 
 body {
     width: 400px;
-    font-family: "Nunito",sans-serif;
+    font-family: "Nunito", sans-serif;
 }
 
 h1 {
@@ -34,21 +34,36 @@ h1 {
 .bar {
     width: 60px;
     background-color: #141318;
+    padding-top: 1rem;
 
     img {
         width: 50px;
-        margin: 5px;
+        margin: 0 5px;
+        padding: 5px;
     }
-    
+
     img[src*="server"] {
         border-radius: 50%;
+
+    }
+
+    .select {
+        position: absolute;
+        background-color: white;
+        height: 35px;
+        width: 5px;
+        top: 25px;
+        transform: translatex(-50%);
+        border-radius: 10px;
     }
 }
+
+/*Start chat*/
 
 main {
     width: 100vh;
     color: white;
-    margin: 15px;
+    padding: 15px;
 }
 
 /*Button*/
@@ -60,21 +75,74 @@ main {
     padding: 5px 80px;
 }
 
-
-.button{
+.button {
     display: flex;
     justify-content: center;
     gap: 15px;
-    
+
     .search {
         background-color: #373A43;
         color: white;
-        line-height: 1;
-        /*Square*/
-        padding: 7px;
+        width: 25px;
         border-radius: 50%;
     }
 }
+
+button {
+    border: none;
+    background-color: transparent;
+    color: white;
+
+    .text,
+    .you {
+        display: block;
+        font-size: 10px;
+        margin-top: 3px;
+    }
+}
+
+/*Chat Message*/
+
+li {
+    display: flex;
+    list-style: none;
+    padding: 10px;
+    gap: 5px;
+    color: rgba(255, 255, 255, 0.382);
+}
+
+li img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.chat {
+    flex-grow: 1;
+    /*Growth factor*/
+
+    .space {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .name {
+        font-size: 14px;
+        font-weight: 700;
+    }
+
+    .texts {
+        font-size: 12px;
+    }
+}
+
+.chat-ev {
+    background-color: #26262E;
+    border-radius: 15px;
+    color: white;
+}
+
+/*Footer*/
 
 .page {
     display: flex;
@@ -90,19 +158,6 @@ main {
     }
 }
 
-button {
-    border: none;
-    background-color: transparent;
-    color:white;
-}
-
-span,
-.you {
-    display: block;
-    font-size: 10px;
-    
- {
-
-    
-    }
+.ico {
+    font-size: 15px;
 }
