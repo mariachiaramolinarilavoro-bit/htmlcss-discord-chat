@@ -5,22 +5,26 @@
 }
 
 body {
-    width: 400px;
+    width: 512px;
     font-family: "Nunito", sans-serif;
+    margin-top: 5px;
+    background-color: #141318;
 }
 
 h1 {
     font-size: 20px;
     padding: 5px;
+    margin-left: 5px;
 }
 
 .vh {
     height: 100vh;
     display: flex;
-    flex-direction: column;
+    flex-direction: column; 
 }
 
 .mess {
+
     display: flex;
     flex-grow: 1;
     /*Cut page*/
@@ -44,7 +48,6 @@ h1 {
 
     img[src*="server"] {
         border-radius: 50%;
-
     }
 
     .select {
@@ -72,18 +75,19 @@ main {
     background-color: #373A43;
     color: white;
     border-radius: 20px;
-    padding: 5px 80px;
+    padding: 5px 120px;
 }
 
 .button {
     display: flex;
-    justify-content: center;
     gap: 15px;
+    margin-left: 15px;
+    margin-bottom: 10px;
 
     .search {
         background-color: #373A43;
         color: white;
-        width: 25px;
+        width: 28px;
         border-radius: 50%;
     }
 }
@@ -119,6 +123,7 @@ li img {
 
 .chat {
     flex-grow: 1;
+    
     /*Growth factor*/
 
     .space {
